@@ -6,6 +6,10 @@
 
 İzmir’de web uygulamaları ve belge işleme sistemleri geliştiriyorum. Hukuçum’un üç kurucu ortağından biriyim. Bir sözleşmedeki tek kelimenin ya da faturadaki birkaç rakamın neyi değiştirdiğini görünür kılan araçlarla ilgileniyorum.
 
+[![Tüm dallardaki benzersiz commit sayısı](atlas/activity-tr.svg)](engineering.md#counting-commits)
+
+[Bir fatura iki kez gönderilirse ne olur? Teknik notlar ve testler (EN)](engineering.md)
+
 ## [Hukuçum](https://hukukcumai.com/)
 
 Bir sözleşmenin ilk sürümünde ödeme teslimden **sonra**, ikincisinde **önce** yapılacak. Hukuçum’da metinleri karşılaştırabilir, resmî kaynaklara bakabilir ve aynı dosyada bir yanıt taslağı hazırlayabilirsin.

@@ -9,6 +9,10 @@
 
 I’m Umut, a full-stack developer in İzmir and co-founder of [Hukuçum](https://hukukcumai.com/). I build tools that help people spot a changed clause in a contract or a mismatch on an invoice.
 
+[![Unique commits across all branches](atlas/activity.svg)](engineering.md#counting-commits)
+
+[What happens when an invoice arrives twice? Read the engineering notes and tests →](engineering.md)
+
 <p align="center">
   <a href="https://github.com/umutadiyaman59-debug/hukucum-showcase"><picture>
     <source media="(max-width: 700px)" srcset="./atlas/hukucum-m.webp">

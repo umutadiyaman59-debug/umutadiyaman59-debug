@@ -1,27 +1,26 @@
-name: Public activity
+name: Verified commit count
 on:
-  schedule:
-    - cron: '23 4 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['scripts/activity.mjs', '.github/workflows/activity.yml']
+    inputs:
+      total:
+        description: Deduplicated author count
+        required: true
+        type: string
 permissions:
   contents: write
-concurrency: public-activity
+concurrency: verified-activity
 jobs:
   render:
+    if: github.actor == github.repository_owner && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - run: node scripts/activity.mjs
+      - run: node scripts/activity.mjs "$TOTAL"
         env:
-          GH_TOKEN: ${{ github.token }}
+          TOTAL: ${{ inputs.total }}
       - run: |
           git add atlas/activity.svg atlas/activity-tr.svg
           git diff --cached --quiet && exit 0
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public activity'
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh verified commit count'
           git push origin HEAD:main
+
