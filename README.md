@@ -45,7 +45,7 @@ I’m Umut, a full-stack developer in İzmir and co-founder of [Hukuçum](https:
   </picture>
 </p>
 
-![Public GitHub activity and languages](atlas/activity.svg)
+<img src="./atlas/activity.svg" width="100%" alt="Public GitHub activity and languages">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/umut-adiyaman-9a1620255/"><picture>
@@ -59,7 +59,7 @@ I’m Umut, a full-stack developer in İzmir and co-founder of [Hukuçum](https:
   <a href="https://www.linkedin.com/in/umut-adiyaman-9a1620255/"><img src="./atlas/linkedin.webp" width="49%" alt="Connect on LinkedIn"></a>
 </p>
 
-![Paper bird, ferry and a blinking hologram on İzmir Bay](atlas/signature.svg)
+<img src="./atlas/signature.svg" width="100%" alt="Paper bird, ferry and a blinking hologram on İzmir Bay">
 
 <p align="center">
   <picture>
