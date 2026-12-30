@@ -1,43 +1,53 @@
 <p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="./assets/coast-small.png">
-    <img src="./assets/coast.png" width="100%" alt="Umut Adıyaman · Full-stack developer and co-founder of Hukuçum in İzmir, Türkiye. A pixel-art cat codes by the Aegean at sunset.">
-  </picture>
+  <a href="https://hukukcumai.com/"><picture>
+    <source media="(max-width: 700px)" srcset="./atlas/umut-m.webp">
+    <img src="./atlas/umut.webp" alt="Umut Adıyaman · Full-stack developer in İzmir, Türkiye and co-founder of Hukuçum. Paper birds take flight from a law book above the bay." width="100%">
+  </picture></a>
 </p>
-
-I build tools that turn documents into something people can act on. At **[Hukuçum](https://hukukcumai.com/)**, that means helping a lawyer spot what changed between two contracts and draft a response.
 
 <p align="center">
   <a href="https://hukukcumai.com/"><picture>
-    <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="./assets/hukucum-small-day.png">
-    <source media="(max-width: 700px)" srcset="./assets/hukucum-small.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hukucum-day.png">
-    <img src="./assets/hukucum.png" width="100%" alt="Hukuçum · Compare contracts, check sources and draft petitions.">
+    <source media="(max-width: 700px)" srcset="./atlas/hukucum-m.webp">
+    <img src="./atlas/hukucum.webp" alt="Hukuçum · Compare contracts, check legal sources, draft a response and track the case." width="100%">
   </picture></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/umutadiyaman59-debug/invoice-intake-pipeline"><picture>
-    <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="./assets/invoices-small-day.png">
-    <source media="(max-width: 700px)" srcset="./assets/invoices-small.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/invoices-day.png">
-    <img src="./assets/invoices.png" width="100%" alt="Invoice Intake · A public reference pipeline for validating invoices with Python and Celery.">
+    <source media="(max-width: 700px)" srcset="./atlas/pipeline-m.webp">
+    <img src="./atlas/pipeline.webp" alt="Invoice Intake · In a sample invoice, the subtotal plus tax comes to 711.62 but the stated total is 750.00. The Python pipeline flags it for review." width="100%">
   </picture></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./atlas/workbench-m.webp">
+    <img src="./atlas/workbench.webp" alt="Tools on my workbench · TypeScript, React, Vite, Node.js, Python, PostgreSQL, Tailwind CSS, Redis, Docker, Vercel, FastAPI and Git." width="100%">
+  </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/umutadiyaman59-debug/bilge-ai"><picture>
-    <source media="(max-width: 700px) and (prefers-color-scheme: light)" srcset="./assets/bilge-small-day.png">
-    <source media="(max-width: 700px)" srcset="./assets/bilge-small.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/bilge-day.png">
-    <img src="./assets/bilge.png" width="100%" alt="Bilge · A Turkish chat app with streaming replies and PDF export.">
+    <source media="(max-width: 700px)" srcset="./atlas/bilge-m.webp">
+    <img src="./atlas/bilge.webp" alt="Bilge · I built a bilingual chat app with React and TypeScript. It streams answers in Turkish and English and exports conversations as PDFs." width="100%">
   </picture></a>
 </p>
 
 <p align="center">
-  <code>TypeScript</code> <code>Python</code> <code>FastAPI</code> <code>Celery</code> <code>Redis</code> <code>PostgreSQL</code>
+  <a href="https://www.linkedin.com/in/umut-adiyaman-9a1620255/"><picture>
+    <source media="(max-width: 700px)" srcset="./atlas/hello-m.webp">
+    <img src="./atlas/hello.webp" alt="What are you building? I’d love to hear about it. Let’s talk." width="100%">
+  </picture></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/umut-adiyaman-9a1620255/">Connect on LinkedIn</a> &nbsp; · &nbsp; <a href="https://hukukcumai.com/">Visit Hukuçum</a>
+  <a href="mailto:umutadiyaman59@gmail.com"><img src="./atlas/email.webp" width="49%" alt="Send Umut an email"></a>
+  <a href="https://www.linkedin.com/in/umut-adiyaman-9a1620255/"><img src="./atlas/linkedin.webp" width="49%" alt="Connect on LinkedIn"></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px)" srcset="./atlas/night-m.webp">
+    <img src="./atlas/night.webp" alt="Late at night in İzmir, a glowing paper crane flies above the bay." width="100%">
+  </picture>
 </p>
