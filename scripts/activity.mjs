@@ -8,7 +8,7 @@ const query=`query {user(login:"${user}") {
 const {data:{user:u}}=JSON.parse(execFileSync('gh',['api','graphql','-f','query='+query],{encoding:'utf8'}))
 if(!u||!u.repositories.nodes.length||u.repositories.pageInfo.hasNextPage)throw Error('Unexpected public repository sample')
 const c=u.contributionsCollection, weeks=c.contributionCalendar.weeks, days=weeks.flatMap(w=>w.contributionDays)
-if(days.length<360||days.length>367)throw Error('Invalid activity window')
+if(!days.length||weeks.length>54)throw Error('Invalid activity window')
 const langs=new Map()
 for(const repo of u.repositories.nodes)for(const {size,node:{name}} of repo.languages.edges)langs.set(name,(langs.get(name)||0)+size)
 const list=[...langs].sort((a,b)=>b[1]-a[1]).slice(0,4).map(([name])=>name.replaceAll('&','&amp;').replaceAll('<','&lt;')).join('   ·   ')
@@ -17,7 +17,7 @@ for(const tr of [false,true]){
 let labels=tr?['Katkı','Commit','PR','Aktif gün']:['Contributions','Commits','PRs','Active days']
 let svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 408" font-family="Segoe UI,Arial,sans-serif"><rect width="1100" height="408" rx="28" fill="#0d1924"/>'
 function txt(x,y,size,s,fill='#b9cedb'){svg+='<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+fill+'">'+s+'</text>'}
-txt(42,49,25,tr?'GitHub  /  Son 12 ay':'GitHub  /  Last 12 months','#69eee0')
+txt(42,49,25,tr?'GitHub  /  Katkı takvimi':'GitHub  /  Contribution calendar','#69eee0')
 txt(710,49,22,days[0].date+'  —  '+days.at(-1).date)
 counts.forEach((v,i)=>{txt(42+260*i,115,52,v,'#fff9ef');txt(42+260*i,148,24,labels[i])})
 weeks.forEach((w,i)=>w.contributionDays.forEach(d=>{let n=d.contributionCount;svg+='<rect x="'+(43+i*19)+'" y="'+(181+d.weekday*19)+'" width="15" height="15" rx="4" fill="'+(!n?'#203444':n<3?'#258581':n<6?'#61e3ce':'#ffc06b')+'"/>'}))
