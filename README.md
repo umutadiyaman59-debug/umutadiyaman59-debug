@@ -45,8 +45,6 @@ I’m Umut, a full-stack developer in İzmir and co-founder of [Hukuçum](https:
   </picture>
 </p>
 
-<img src="./atlas/activity.svg" width="100%" alt="Public GitHub activity and languages">
-
 <p align="center">
   <a href="https://www.linkedin.com/in/umut-adiyaman-9a1620255/"><picture>
     <source media="(max-width: 700px)" srcset="./atlas/hello-m.webp">

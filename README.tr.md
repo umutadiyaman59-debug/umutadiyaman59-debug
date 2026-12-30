@@ -24,8 +24,6 @@ Türkçe ve İngilizce sohbet arayüzü. Yanıtlar geldikçe okunabiliyor ve kon
 
 Bir gece radyo yayınında yarından gelen kendi sesini duysan ne yapardın? **Gece Frekansı** ve diğer Türkçe hikâyeleri keşfet.
 
-<img src="./atlas/activity-tr.svg" width="100%" alt="GitHub katkı takvimim">
-
 [İletişim](mailto:umutadiyaman59@gmail.com) · [LinkedIn](https://www.linkedin.com/in/umut-adiyaman-9a1620255/)
 
 <img src="./atlas/signature.svg" width="100%" alt="İzmir Körfezi’nde gece">
