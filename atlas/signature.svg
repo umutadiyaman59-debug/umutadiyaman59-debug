@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 195" role="img" aria-label="İzmir at night. A ferry crosses the bay under a constellation and an origami bird.">
+<defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#124351"/><stop offset="1" stop-color="#081723"/></linearGradient><linearGradient id="sky" x2=".8" y2=".8"><stop stop-color="#081521"/><stop offset="1" stop-color="#185064"/></linearGradient></defs>
+<style>
+@keyframes fly{0%{transform:translate(-85px,88px)}40%{transform:translate(390px,43px)}75%{transform:translate(830px,79px)}100%{transform:translate(1160px,22px)}}
+@keyframes wing{50%{transform:scaleY(-.38)}}
+@keyframes sail{from{transform:translateX(-150px)}to{transform:translateX(1130px)}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes blink{0%,91%,95%,100%{transform:scaleY(1)}93%{transform:scaleY(.06)}}
+@media(prefers-reduced-motion:no-preference){#bird{animation:fly 15s linear infinite}#feather{animation:wing 1.6s ease-in-out infinite}#boat{animation:sail 42s linear infinite -14s}.glow{animation:pulse 3s ease-in-out infinite}#eyes{animation:blink 5s infinite}}
+</style>
+<rect width="1100" height="195" rx="20" fill="url(#sky)"/>
+<path fill="#091b29" d="M0 124L70 104 110 108 175 96 250 123 310 121 370 105 495 130 630 102 710 112 860 73 947 112 1100 87V160H0Z"/>
+<path stroke="#feb95a" stroke-width="3" stroke-dasharray="4 9 1 3 2 6" d="M0 131H1100M640 119H938M75 123H250"/>
+<g fill="#ffedc0" class="glow"><circle cx="69" cy="45" r="2"/><circle cx="128" cy="77" r="3"/><circle cx="276" cy="31" r="2"/><circle cx="691" cy="41" r="3"/><circle cx="858" cy="24" r="2"/><circle cx="488" cy="89" r="3"/><path d="M770 48q-12 26 18 24-22 21-31-4-2-13 13-20"/></g>
+<path fill="url(#water)" d="M0 136H1100V175Q1100 195 1080 195H20Q0 195 0 175Z"/>
+<path stroke="#40abb8" opacity=".6" stroke-dasharray="55 110 17 26" d="M10 148H1090M45 176H1070M90 162H1080"/>
+<g id="boat" transform="translate(470 0)"><path fill="#fbebd0" d="M0 142h100l-11 13H14ZM14 129h66v12H14ZM24 118h47v9H24Z"/><path stroke="#062334" stroke-width="6" stroke-dasharray="6 4" d="M18 135h61M29 123h40"/><path stroke="#f8ab49" stroke-width="4" d="M13 153h77"/><path stroke="#abded8" d="M-45 156H98M-9 159H78"/></g>
+<g id="bird" transform="translate(400 49)"><path fill="#f6ebdd" d="M-32 0L7-3 20-16 32-10 21-10 9 7Z"/><path fill="#65eee2" d="M-4 4L-24 16 5 5Z"/><path id="feather" fill="white" d="M-5 2L-40-23 9-2Z"/></g>
+<g transform="translate(974 62)"><rect x="-35" y="-22" width="70" height="43" rx="15" fill="#092534" stroke="#62f2df" stroke-width="3"/><g id="eyes" fill="#64fbe6"><circle cx="-12" r="5"/><circle cx="12" r="5"/></g><g stroke="#63ffef" fill="none" class="glow"><path d="M-18 25L-8 64H8L18 25"/><ellipse cy="66" rx="32" ry="4"/></g></g></svg>
