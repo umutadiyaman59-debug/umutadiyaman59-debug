@@ -1,0 +1,27 @@
+name: Public activity
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/activity.mjs', '.github/workflows/activity.yml']
+permissions:
+  contents: write
+concurrency: public-activity
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/activity.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git add atlas/activity.svg atlas/activity-tr.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public activity'
+          git push origin HEAD:main
