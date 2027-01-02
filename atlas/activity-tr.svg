@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 294" width="1000" height="294" data-total="659" font-family="Segoe UI,Arial,sans-serif">
-<title>659 açık ve özel depolarda benzersiz commit</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 294" width="1000" height="294" data-total="683" font-family="Segoe UI,Arial,sans-serif">
+<title>683 açık ve özel depolarda benzersiz commit</title>
 <defs><linearGradient id="sea"><stop stop-color="#0d1924"/><stop offset="1" stop-color="#103344"/></linearGradient></defs>
 <rect width="1000" height="294" rx="28" fill="url(#sea)"/>
 <g fill="#70efdc" font-size="21" font-family="monospace" letter-spacing="2"><text x="45" y="50">UMUT ADIYAMAN  /  GIT</text></g>
-<g fill="#fcf3df"><text x="40" y="169" font-family="Georgia,serif" font-weight="bold" font-size="114">659</text>
+<g fill="#fcf3df"><text x="40" y="169" font-family="Georgia,serif" font-weight="bold" font-size="114">683</text>
 <text x="47" y="211" font-size="29">Benzersiz commit</text></g>
 <path stroke="#406270" d="M380 46V214"/>
 <g transform="translate(432 95)" fill="none" stroke-width="4"><path d="M0 50H520" stroke="#62edda"/><path d="M44 50C100 50 80 -18 139 -18H250Q285 -18 315 18T392 50" stroke="#ffc06b"/><path d="M172 50C195 50 198 95 240 95H355C401 95 406 50 461 50" stroke="#8da8ff"/>
 <circle cx="0" cy="50" r="9" stroke="#62edda" fill="#0d2431"/><circle cx="44" cy="50" r="9" stroke="#62edda" fill="#0d2431"/><circle cx="139" cy="-18" r="9" stroke="#ffc06b" fill="#0d2431"/><circle cx="250" cy="-18" r="9" stroke="#ffc06b" fill="#0d2431"/><circle cx="172" cy="50" r="9" stroke="#62edda" fill="#0d2431"/><circle cx="240" cy="95" r="9" stroke="#8da8ff" fill="#0d2431"/><circle cx="355" cy="95" r="9" stroke="#8da8ff" fill="#0d2431"/><circle cx="392" cy="50" r="9" stroke="#62edda" fill="#0d2431"/><circle cx="461" cy="50" r="9" stroke="#62edda" fill="#0d2431"/><circle cx="520" cy="50" r="9" stroke="#62edda" fill="#0d2431"/></g>
-<g fill="#cedee3" font-size="22"><text x="47" y="263">Açık ve özel geçmiş · Tüm dallar</text><text text-anchor="end" x="952" y="263">Sayım  2026-12-31</text></g>
+<g fill="#cedee3" font-size="22"><text x="47" y="263">Açık ve özel geçmiş · Tüm dallar</text><text text-anchor="end" x="952" y="263">Sayım  2027-01-02</text></g>
 </svg>
